@@ -52,7 +52,7 @@ jobs:
           path: playwright-report/
           retention-days: 30
 
-    test-report:
+  test-report:
     name: Test Report Check
     runs-on: ubuntu-latest
 
