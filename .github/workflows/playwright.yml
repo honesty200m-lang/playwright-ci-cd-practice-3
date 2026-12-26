@@ -17,7 +17,7 @@ on:
     
 jobs:
   test:
-    environment : QA
+    environment: ${{ inputs.environment || 'QA' }}
 
     timeout-minutes: 60
     runs-on: ubuntu-latest
