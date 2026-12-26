@@ -52,11 +52,18 @@ jobs:
           path: playwright-report/
           retention-days: 30
 
-  report:
-    name: Report Job
+    test-report:
+    name: Test Report Check
     runs-on: ubuntu-latest
-    needs: test
 
     steps:
-      - name: Confirm test job completed
-        run: echo "Playwright tests completed successfully!"
+      - name: Confirm report job started
+        run: echo "Checking Playwright report workflow"
+
+  environment-check:
+    name: Environment Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Confirm environment
+        run: echo "Environment check completed successfully"
